@@ -3,6 +3,14 @@
   <head>
     <meta charset="UTF-8">
     <title>Odin Recipes</title>
+    <style>
+    iframe {
+      border: none;
+      width: 100%;
+      height: 80vh; /* Takes 80% of the screen height so content isn't cut off */
+      display: block;
+    }
+  </style>
   </head>
 
   <body>
@@ -11,13 +19,8 @@
     <a href="Recipes/Biryani.html" target="content-container">Biryani Recipe</a>
     <a href="Recipes/Ingredients.html" target="content-container">Ingredients</a>
     <a href="Recipes/Cooking.html" target="content-container">Cooking Steps</a>
-<!-- Target Container -->
-    <iframe 
-      name="content-container" 
-      style="border: none; width: 100%; overflow: hidden;" 
-      scrolling="no"
-      onload="this.style.height = this.contentWindow.document.documentElement.scrollHeight + 'px';">
-    </iframe>
+<!-- Borderless Container -->
+    <iframe name="box" src="page1.html"></iframe>
   </body>
 
 </html>
